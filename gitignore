@@ -1,0 +1,25 @@
+# --- data (large; rebuild with data_prep/ scripts) ---
+GalaxyZoo_data/
+galaxy_images/
+*.npy
+
+# --- trained models / checkpoints (publish the final one as a GitHub Release asset) ---
+*.keras
+*.h5
+
+# --- per-run figures (copy the final ones into results/) ---
+/*/galaxy_*.png
+/*/bce_*.png
+/*/data_check_montage.png
+# ...but DO keep the curated figures in results/ (the patterns above would otherwise hide them)
+!/results/*.png
+
+# --- python / editor ---
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+tempCodeRunnerFile.py
