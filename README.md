@@ -1,1 +1,0 @@
-# labeled_galaxy_classifier
